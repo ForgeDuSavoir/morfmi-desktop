@@ -1,1 +1,5 @@
-- [x] Rédiger la philosophie du projet pour guider les choix techniques
+- [x] Documenter le choix de Wayland pour la session graphique.
+- [x] Expliquer les risques que limitent les interfaces documentées et les permissions de l’agent.
+- [x] Documenter le choix de Hyprland comme compositeur Wayland.
+- [x] Documenter le choix de Quickshell pour le shell de bureau.
+- [x] Documenter le choix d’Arch Linux comme distribution de base.

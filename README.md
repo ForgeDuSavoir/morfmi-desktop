@@ -1,6 +1,6 @@
-# MorfMi OS
+# Morfmi OS
 
-MorfMi OS est une distribution Linux hautement personnalisable avec l’aide de l'intelligence artificielle.
+Morfmi OS est une distribution Linux hautement personnalisable avec l’aide de l'intelligence artificielle.
 
 Son ambition est de créé un système qui s’adapter à ta façon de travailler, et non l’inverse. Tu choisis comment il se comporte, sans avoir à choisir les composants qui le font fonctionner, apprendre à configurer Linux ou écrire du code.
 
@@ -18,8 +18,8 @@ Par exemple, tu pourrais demander : « Quand je partage mon écran, masque mes n
 
 ## État du projet
 
-Le projet est en phase de conception. Aucune version n’est encore disponible à l’installation. La distribution Linux de base et les composants du bureau restent à choisir.
+Le projet est en phase de conception. Aucune version n’est encore disponible à l’installation. Morfmi OS s’appuiera sur Arch Linux. La session graphique reposera sur Wayland, avec Hyprland comme compositeur et un shell de bureau basé sur Quickshell. Voir [l’architecture](docs/Architecture.md).
 
 ## Licence
 
-MorfMi OS est publié sous licence MIT.
+Morfmi OS est publié sous licence MIT.
