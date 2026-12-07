@@ -8,7 +8,7 @@ L’IA aide l’utilisateur à préciser ce qu’il veut, à trouver une répons
 
 Morfmi distingue la **liberté d’usage** — choisir l’apparence et le comportement de son bureau — de la **liberté de choisir ses outils**. Le projet privilégie la première : Morfmi choisit des composants cohérents, et l’utilisateur décide comment il veut travailler.
 
-Par exemple, pour choisir entre des fenêtres flottantes, une disposition en mosaïque ou une disposition à défilement, l’utilisateur ne devrait pas avoir à comparer KDE Plasma, GNOME, Hyprland et Niri. Morfmi retient Hyprland et cherche à offrir ces comportements par la configuration, dans la limite de ce que le compositeur permet.
+Par exemple, pour choisir entre des fenêtres flottantes, une disposition en mosaïque ou une disposition à défilement, l’utilisateur ne devrait pas avoir à comparer KDE Plasma, GNOME, Hyprland et Niri. Morfmi retient Hyprland et cherche à offrir ces comportements par la configuration.
 
 ## Configurer avant de développer
 

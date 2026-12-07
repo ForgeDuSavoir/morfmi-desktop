@@ -14,7 +14,7 @@ Le bureau doit aider à passer d’une tâche à l’autre et à reprendre un co
 
 ## Éléments de l’environnement de bureau
 
-Certains logiciels ont tendances à vouloir gérer des choses qui n'est pas leur rôle.
+Certains logiciels ont tendances à vouloir gérer des choses qui ne sont pas leur rôle.
 Ici, je décrit chaque composant du bureau Morfmi, ainsi que leur rôle.
 
 - **Fenêtre** : une surface de travail pour lire, écrire ou consulter. Les onglets et les vues scindées restent utiles dans un outil, sans avoir à organiser le travail à l’échelle de tout le bureau.
@@ -22,9 +22,5 @@ Ici, je décrit chaque composant du bureau Morfmi, ainsi que leur rôle.
 - **Gestionnaire de fenêtres** : il organise l’affichage et la navigation. Il doit répondre à la fois au besoin de bureaux fixes, que d'un groupe de bureaux dynamiques.
 - **Gestionnaire de sessions** : il rattache un ou plusieurs bureaux à un contexte pour pouvoir mettre une activité en pause et la reprendre plus tard. Il créé essentiellement des groupe de bureaux afin d'avoir une séparation logique du contexte et des activités.
 - **Barre système, lanceur et notifications** : la barre donne les repères utiles d’un coup d’œil, le lanceur privilégie les actions et ressources du contexte, et les notifications n’interrompent le travail que si nécessaire.
-
-## Évaluer les choix par l’usage
-
-Un choix d’interface est utile s’il rend les transitions plus simples et garde les fenêtres faciles à retrouver. Il est moins adapté s’il remplace le rangement manuel des fenêtres par une autre tâche de rangement, par exemple la gestion d’un ensemble de bureaux préparés à l’avance. Les réglages permettent d’adapter cette ergonomie ; ils ne doivent pas être nécessaires pour en tirer parti.
 
 Voir [l’architecture de la session graphique](Architecture.md#session-graphique--wayland) pour les choix de composants.

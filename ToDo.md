@@ -1,4 +1,2 @@
-- [x] Documenter l’ergonomie du bureau et le rôle du cadre d’intégration IA.
-- [x] Séparer la philosophie de gestion du bureau et celle de la personnalisation avec l’IA.
 - [ ] Terminer les décision du socle Linux
 - [ ] Valider en VM le démarrage sur `linux` et `linux-lts` ainsi que la récupération avec GRUB et grub-btrfs sur Btrfs, avec et sans LUKS2.
