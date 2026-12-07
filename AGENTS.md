@@ -1,4 +1,4 @@
-# Guide de travail — Morfmi OS
+# Guide de travail — Morfmi
 
 ## Structure du projet
 

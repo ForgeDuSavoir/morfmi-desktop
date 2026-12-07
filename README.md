@@ -1,14 +1,6 @@
-# Morfmi OS
+# Morfmi
 
-Morfmi OS est une distribution Linux hautement personnalisable avec l’aide de l'intelligence artificielle.
-
-Son ambition est de créé un système qui s’adapter à ta façon de travailler, et non l’inverse. Tu choisis comment il se comporte, sans avoir à choisir les composants qui le font fonctionner, apprendre à configurer Linux ou écrire du code.
-
-L'idée est de :
-- configurer un outil hautement personnalisable plutôt que de choisir parmi un catalogue d'outils
-- sans la complexité qui vient avec ce genre d'outils
-
-Le choix de l'utilisateur se porte donc sur la manière de fonctionner et pas sur les outils utilisés. 
+Morfmi est un environnement de bureau Linux qui s’adapte à ta façon de travailler. Avec l’aide d’une IA, tu choisis comment ton bureau se comporte sans devoir maîtriser les outils qui le font fonctionner ni changer de distribution.
 
 Pour en savoir plus, voir la [philosophie du projet](docs/Philosophie.md).
 
@@ -16,10 +8,15 @@ Pour en savoir plus, voir la [philosophie du projet](docs/Philosophie.md).
 
 Par exemple, tu pourrais demander : « Quand je partage mon écran, masque mes notifications. » L’IA chercherait à relier la détection du partage d’écran au mode « Ne pas déranger ». Une fois configuré, ce comportement resterait actif même si l’IA n’est pas disponible.
 
-## État du projet
+## Deux façons de l’installer
 
-Le projet est en phase de conception. Aucune version n’est encore disponible à l’installation. Morfmi OS s’appuiera sur Arch Linux. La session graphique reposera sur Wayland, avec Hyprland comme compositeur et un shell de bureau basé sur Quickshell. Voir [l’architecture](docs/Architecture.md).
+- **Sur ta distribution** : le bureau Morfmi vise Arch Linux, Fedora, Debian, Ubuntu et leurs dérivées.
+- **Avec une image ISO prête à l’emploi** : le même bureau, intégré à un système basé sur Arch Linux, pour ne pas avoir à installer et configurer les deux séparément.
+
+Le retour arrière des changements apportés par Morfmi fait partie du bureau, quel que soit le mode d’installation. Il doit rester accessible même si la session graphique ne démarre plus.
+
+Le projet est en phase de conception. Ni le bureau ni l’image ISO ne sont encore disponibles. Voir [l’architecture](docs/Architecture.md) pour le périmètre de chaque mode d’installation.
 
 ## Licence
 
-Morfmi OS est publié sous licence MIT.
+Morfmi est publié sous licence MIT.

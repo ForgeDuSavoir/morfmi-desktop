@@ -1,10 +1,10 @@
-# Philosophie de Morfmi OS
+# Philosophie de Morfmi
 
 ## L’ambition : un système qui s’adapte à l’utilisateur
 
-Morfmi OS veut rendre la personnalisation du système accessible sans demander à l’utilisateur de devenir administrateur système. L’objectif est de partir d’un système simple à installer et prêt à l’emploi, puis de pouvoir l’adapter à sa façon de travailler sans avoir à apprendre comment il est construit.
+Morfmi veut rendre la personnalisation du bureau accessible sans demander à l’utilisateur de devenir administrateur système. L’objectif est de partir d’un bureau prêt à l’emploi, puis de l’adapter à sa façon de travailler sans avoir à apprendre comment il est construit.
 
-Le projet privilégie la **liberté d’usage** : choisir ce que le système fait et comment il se comporte. Elle se distingue de la **liberté d’implémentation** : choisir les outils qui produisent ce comportement. Par exemple, l’utilisateur doit pouvoir décider quand ses notifications l’interrompent sans devoir comparer plusieurs gestionnaires de notifications. Morfmi OS fournit un ensemble cohérent de composants de départ : il ne bloque pas leur remplacement, mais n’en fait pas une étape de la personnalisation qu’il propose.
+Le projet privilégie la **liberté d’usage** : choisir ce que le système fait et comment il se comporte. Elle se distingue de la **liberté d’implémentation** : choisir les outils qui produisent ce comportement. Par exemple, l’utilisateur doit pouvoir décider quand ses notifications l’interrompent sans devoir comparer plusieurs gestionnaires de notifications. Morfmi fournit un ensemble cohérent de composants de bureau : il ne bloque pas leur remplacement, mais n’en fait pas une étape de la personnalisation. Ce choix ne s’étend pas à la distribution hôte.
 
 ## Les principes fondamentaux 
 
@@ -18,9 +18,9 @@ Le projet privilégie la **liberté d’usage** : choisir ce que le système fai
 
 ## Les moyens : des choix au service de cette ambition
 
-### S’appuyer sur Linux sans en transférer la complexité à l’utilisateur
+### Séparer les choix du bureau de ceux du socle
 
-Morfmi OS s’appuie sur une distribution et des composants existants plutôt que de réimplémenter et maintenir leurs fonctions. L’image ISO est le moyen retenu à terme pour simplifier l’installation. Une distribution de base ne se juge donc pas seulement à la facilité de produire une ISO, mais aussi à la compatibilité matérielle et logicielle, à la simplicité des mises à jour et à la possibilité de retrouver un système fonctionnel après un problème.
+Morfmi s’appuie sur les composants existants de Linux sans imposer une distribution à qui en utilise déjà une. Pour qui ne souhaite pas faire ce choix, l’image ISO fournit le même bureau avec un socle sélectionné pour sa compatibilité, la simplicité de ses mises à jour et ses possibilités de récupération.
 
 ### Privilégier des outils simples, ouverts et combinables
 
@@ -34,8 +34,8 @@ Pour répondre à un besoin, on cherche d’abord un réglage existant, puis une
 
 L’agent IA sert à traduire un besoin formulé par l’utilisateur en changements de configuration. Il prend en charge la complexité technique sans décider à la place de l’utilisateur du comportement souhaité. Une fois les changements appliqués, le système doit continuer à fonctionner sans agent ni accès à un modèle.
 
-Pour que cette délégation soit fiable, les outils doivent permettre d’examiner les changements, de les valider avant leur application et de revenir à une configuration fonctionnelle. La documentation aide l’agent à distinguer ce que le système sait faire de ce qu’il suppose possible. Les permissions limitent les effets d’une erreur : connaître une interface ne doit pas donner à l’agent le droit d’utiliser toutes ses capacités. Voir [l’application de ce principe au bureau](Architecture.md#personnalisation-du-bureau-par-lagent-ia).
+Pour que cette délégation soit fiable, les outils doivent permettre d’examiner les changements, de les valider avant leur application et de revenir à une configuration fonctionnelle sans dépendre de l’IA, de la session graphique ni d’instantanés du système. La documentation aide l’agent à distinguer ce que le système sait faire de ce qu’il suppose possible. Les permissions limitent les effets d’une erreur : connaître une interface ne doit pas donner à l’agent le droit d’utiliser toutes ses capacités. Voir [l’application de ce principe au bureau](Architecture.md#personnalisation-du-bureau-par-lagent-ia).
 
 ## Trancher entre deux options
 
-Partir d’un besoin utilisateur concret et vérifier comment chaque option y répond : que doit faire l’utilisateur lui-même ? Que peut-on obtenir par configuration ? Le résultat fonctionne-t-il sans IA et peut-on revenir en arrière ? À besoin couvert, privilégier la solution qui simplifie le plus l’usage sans reporter la complexité sur du code spécifique à maintenir.
+Partir de la responsabilité du composant dans le système final. Les cas concrets servent à vérifier les choix, pas à définir seuls l’architecture. Pour les choix propres au socle de l’image ISO, voir le [guide de choix des composants du socle](Critères%20de%20décisions%20des%20composants.md).
