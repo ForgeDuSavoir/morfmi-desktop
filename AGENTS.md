@@ -3,7 +3,7 @@
 ## Structure du projet
 
 - `README.md` : présentation du projet et point d’entrée de la documentation pour l’utilisateur final.
-- `docs/` : documentation détaillée du projet, dont `docs/Philosophie.md` pour la vision et les principes.
+- `docs/` : documentation détaillée du projet. Les pages préfixées par `Philosophie -` exposent les principes et les décisions de leur domaine ; `docs/Architecture.md` décrit les composants et leur intégration.
 - `ToDo.md` : liste des tâches à faire et des tâches terminées en attente de commit.
 - `brainstorming/` : notes de travail privées, dont les réflexions personnelles et la synthèse de la discussion avec ChatGPT. Exclure tout le dossier du versionnement avec `/brainstorming/` dans le `.gitignore` à la racine du projet. Ne pas publier ces notes.
 - `scripts/` : scripts propres au projet, dont `scripts/commit.sh`.

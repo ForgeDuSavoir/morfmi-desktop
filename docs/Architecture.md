@@ -1,4 +1,4 @@
-# Architecture de Morfmi
+# Architecture de Morfmi Desktop
 
 ## Le bureau sur une distribution existante
 
@@ -30,7 +30,18 @@ Morfmi retient Quickshell pour livrer un shell minimaliste mais prêt à l’emp
 
 Les réglages documentés restent la voie privilégiée pour les personnalisations courantes. Une modification du QML relève d’une extension du shell et reste soumise aux mêmes exigences de vérification et de retour arrière.
 
-### Personnalisation du bureau par l’agent IA
+### Organisation du travail
+
+Le `fit-scroller`, le `session-manager`, les bureaux dynamiques et les *scratchpads* font partie du bureau de base et fonctionnent sans IA. Voir la [philosophie de gestion des fenêtres, bureaux et contextes](Philosophie%20-%20Gestion%20des%20fen%C3%AAtres%2C%20bureaux%20et%20contextes.md) pour le rôle de chacun.
+
+## Personnalisation du bureau par l’agent IA
+
+Morfmi prévoit de fournir le cadre d’intégration (*harness*), sans embarquer de modèle d’IA. Ce cadre comprend :
+
+- **Une interface** pour exprimer le comportement souhaité, examiner les changements proposés et décider de leur application.
+- **Des skills et des prompts** pour guider l’agent vers les réglages, outils et méthodes de validation propres à Morfmi.
+- **Des garde-fous** pour borner les opérations autorisées et vérifier les changements avant leur application.
+- **Des évaluations (*evals*)** pour tester le comportement de l’agent sur des scénarios représentatifs, y compris les demandes hors périmètre et les régressions. Elles servent à mesurer la fiabilité du cadre, pas à remplacer les garde-fous.
 
 L’agent passe par des interfaces explicites dont la documentation décrit les réglages, les valeurs acceptées, les commandes et les événements disponibles dans la version utilisée. Il peut ainsi vérifier qu’une capacité existe et comment l’utiliser, au lieu de deviner un nom de réglage, de s’appuyer sur une option obsolète ou d’inventer une commande. Si la capacité manque, l’agent le signale plutôt que de simuler des clics ou des frappes : ces interactions peuvent viser la mauvaise fenêtre ou ne plus fonctionner après une mise à jour.
 

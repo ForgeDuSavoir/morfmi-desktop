@@ -1,12 +1,12 @@
-# Morfmi
+# Morfmi Desktop
 
-Morfmi est un environnement de bureau Linux qui s’adapte à ta façon de travailler. Avec l’aide d’une IA, tu choisis comment ton bureau se comporte sans devoir maîtriser les outils qui le font fonctionner ni changer de distribution.
+Morfmi Desktop est un environnement de bureau Linux conçu pour s’adapter à ta façon de travailler.
 
-Pour en savoir plus, voir la [philosophie du projet](docs/Philosophie.md).
+Il t’aide à organiser tes activités, tes bureaux et tes fenêtres pour que tu puisses te concentrer sur ton travail plutôt que passer ton temps à déplacer ou à retrouver des fenêtres. 
+Pour plus de détails, voir la [philosophie de gestion des fenêtres, bureaux et contextes](docs/Philosophie%20-%20Gestion%20des%20fen%C3%AAtres%2C%20bureaux%20et%20contextes.md).
 
-## Comment ça fonctionnerait ?
-
-Par exemple, tu pourrais demander : « Quand je partage mon écran, masque mes notifications. » L’IA chercherait à relier la détection du partage d’écran au mode « Ne pas déranger ». Une fois configuré, ce comportement resterait actif même si l’IA n’est pas disponible.
+Morfmi est aussi hautement personnalisable, sans te demander d’apprendre à configurer Linux ni à coder. Tu définis l’apparence ou le comportement que tu veux ; Morfmi se charge de l’obtenir. 
+Pour découvrir comment cela fonctionne, voir la [philosophie de personnalisation avec l’IA](docs/Philosophie%20-%20Personnalisation%20avec%20l%27IA.md).
 
 ## Deux façons de l’installer
 

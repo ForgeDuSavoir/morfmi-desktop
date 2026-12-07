@@ -1,9 +1,4 @@
-- [x] Rédiger l’arbre de décision pour le choix des composants du socle.
-- [x] Récupérer la version d’Archinstall embarquée dans la dernière ISO officielle d’Arch Linux.
-- [x] Documenter Btrfs, le chiffrement LUKS2 facultatif, Snapper et snap-pac.
-- [x] Documenter le choix de GRUB avec grub-btrfs sous réserve de validation.
-- [x] Documenter `linux` comme noyau par défaut et `linux-lts` comme noyau de secours.
-- [x] Documenter le choix des firmwares et du microcode.
-- [x] Documenter le choix de NetworkManager avec son backend standard.
-- [x] Documenter la séparation entre le bureau Morfmi et l’image d’installation basée sur Arch.
+- [x] Documenter l’ergonomie du bureau et le rôle du cadre d’intégration IA.
+- [x] Séparer la philosophie de gestion du bureau et celle de la personnalisation avec l’IA.
+- [ ] Terminer les décision du socle Linux
 - [ ] Valider en VM le démarrage sur `linux` et `linux-lts` ainsi que la récupération avec GRUB et grub-btrfs sur Btrfs, avec et sans LUKS2.
