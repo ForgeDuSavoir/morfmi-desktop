@@ -1,2 +1,8 @@
-- [ ] Terminer les décision du socle Linux
-- [ ] Valider en VM le démarrage sur `linux` et `linux-lts` ainsi que la récupération avec GRUB et grub-btrfs sur Btrfs, avec et sans LUKS2.
+- [x] Choisir et documenter les réglages du socle Arch Linux à partir d’Archinstall.
+- [ ] Lister ce que Morfmi intègre, ainsi que ses dépendances
+- [ ] Lister ce que l'ISO doit fournir en plus du Arch minimale et de Morfmi pour obtenir une expérience de bureau complet
+- [ ] Préparer le profil Archinstall de Morfmi et les réglages d’installation qui ne sont pas couverts par ce profil.
+- [ ] Valider sur matériel NVIDIA Turing ou plus récent l’installation automatique du pilote et le lancement de la session Morfmi sous `linux` et `linux-lts`.
+- [ ] Définir les règles de `firewalld` et vérifier la découverte des imprimantes sur les réseaux où elle est autorisée.
+- [ ] Valider en VM le démarrage sur `linux` et `linux-lts` ainsi que la récupération avec GRUB et grub-btrfs sur Btrfs, avec et sans LUKS2. Vérifier la disposition du clavier au déverrouillage avec un clavier non-US.
+- [ ] Choisir un écran de connexion pour la version ISO
